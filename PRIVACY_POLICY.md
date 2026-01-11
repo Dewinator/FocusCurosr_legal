@@ -53,7 +53,7 @@ Since we do not collect any personal data, there is no personal data to access, 
 
 If you have any questions about this Privacy Policy, please contact us at:
 
-**Email:** support@focuscursor.app
+**Email:** ltrico@icloud.com
 
 ## Consent
 

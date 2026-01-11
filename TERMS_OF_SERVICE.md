@@ -83,7 +83,7 @@ These Terms constitute the entire agreement between you and Focus Cursor regardi
 
 If you have any questions about these Terms, please contact us at:
 
-**Email:** support@focuscursor.app
+**Email:** ltrico@icloud.com
 
 ## 15. Apple-Specific Terms
 
